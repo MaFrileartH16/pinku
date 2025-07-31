@@ -16,22 +16,22 @@ class DatabaseSeeder extends Seeder
   {
     User::factory()->admin()->create([
       'name' => 'Admin',
-      'email' => 'admin@sibuke.test',
-      'password' => bcrypt('admin@sibuke.test'),
+      'email' => 'admin@pinku.id',
+      'password' => bcrypt('admin@pinku.id'),
     ]);
 
     User::factory()->create([
       'name' => 'Petugas',
-      'email' => 'petugas@sibuke.test',
+      'email' => 'petugas@pinku.id',
       'role' => 'petugas',
-      'password' => bcrypt('petugas@sibuke.test'),
+      'password' => bcrypt('petugas@pinku.id'),
     ]);
 
     User::factory()->create([
       'name' => 'Mahasiswa',
-      'email' => 'mahasiswa@sibuke.test',
+      'email' => 'mahasiswa@pinku.id',
       'role' => 'mahasiswa',
-      'password' => bcrypt('mahasiswa@sibuke.test'),
+      'password' => bcrypt('mahasiswa@pinku.id'),
     ]);
 
     // // Petugas dan Mahasiswa random
