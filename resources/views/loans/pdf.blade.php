@@ -49,7 +49,7 @@
 <div class="box">
   <p><strong>Nama:</strong> {{ $loan->user->name }}</p>
   <p><strong>Judul Buku:</strong> {{ $loan->book_title }}</p>
-  <p><strong>Status:</strong> {{ ucfirst($loan->status) }}</p>
+  <p><strong>Status:</strong> Accepted</p>
   <p><strong>Tanggal:</strong> {{ $loan->created_at->format('d M Y') }}</p>
 </div>
 

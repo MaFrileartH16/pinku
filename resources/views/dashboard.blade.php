@@ -268,7 +268,6 @@
 
           {{-- ================= PETUGAS ================= --}}
           @if ($role === 'petugas')
-            {{-- ... (bagian card statistik tetap sama) ... --}}
             @foreach ([['Menunggu', $countWaiting], ['Ditolak', $countRejected], ['Diterima', $countAccepted]] as [$lbl, $cnt])
               <div class="col-md-6 col-lg-3">
                 <div class="card">
@@ -359,7 +358,6 @@
                 </div>
               </div>
             </div>
-
           @endif
 
           {{-- ================= MAHASISWA ================= --}}
